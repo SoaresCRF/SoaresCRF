@@ -101,7 +101,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="mailto:matheussoarescrf10@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" /></a>&nbsp;&nbsp;
+  <a href="mailto:matheussoares.tech@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" /></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/soarescrf_/"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Instagram.svg" alt="Instagram" width="40" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/matheus-soares-0569b8251/"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" /></a>&nbsp;&nbsp;
   <a href="https://soarescrf.github.io/web-portfolio/"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /></a>
